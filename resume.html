@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Raymond Ofotsu Agormedah</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 8.5in;
+            height: 11in;
+            background-color: white;
+            margin: 0 auto;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #6e3adc;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+            color: #6e3adc;
+        }
+
+        .header p {
+            color: #666;
+            margin: 5px 0;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #6e3adc;
+            border-bottom: 2px solid #6e3adc;
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .job {
+            margin-bottom: 15px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: #333;
+            font-size: 13px;
+        }
+
+        .job-date {
+            color: #ff7e5f;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .company {
+            color: #30b5b2;
+            font-size: 12px;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .job-description {
+            font-size: 12px;
+            margin-left: 15px;
+        }
+
+        .job-description li {
+            margin-bottom: 4px;
+        }
+
+        .summary {
+            font-size: 12px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            font-size: 12px;
+        }
+
+        .skill-item {
+            background-color: #f0f0f0;
+            padding: 8px 12px;
+            border-radius: 4px;
+            border-left: 3px solid #6e3adc;
+        }
+
+        .education-item {
+            margin-bottom: 12px;
+            font-size: 12px;
+        }
+
+        .education-title {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .education-school {
+            color: #30b5b2;
+            font-weight: 500;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>RAYMOND OFOTSU AGORMEDAH</h1>
+            <p>Software Engineer | Frontend Developer</p>
+            <div class="contact-info">
+                <span>📍 Accra, Ghana</span>
+                <span>📧 raymondagormedah01@gmail.com</span>
+                <span>📱 0538316309</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p class="summary">
+                Software Engineer specializing in Frontend Development with strong experience in building modern web applications and systems. Passionate about creating efficient, user-friendly digital solutions and continuously improving technical skills. Interested in advancing into leadership roles such as Head of IT.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="education-item">
+                <p class="education-title">BSc Information Technology</p>
+                <p class="education-school">Ghana Communication Technology University (GCTU)</p>
+                <p style="color: #999; font-size: 11px;">2024 - 2028</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Experience</h2>
+            
+            <div class="job">
+                <div class="job-header">
+                    <span class="job-title">Software Developer</span>
+                    <span class="job-date">3 Years Experience</span>
+                </div>
+                <p class="company">Crewsade</p>
+                <ul class="job-description">
+                    <li>• Developed and maintained web-based systems and applications</li>
+                    <li>• Collaborated on frontend UI improvements and feature development</li>
+                    <li>• Worked with team members to deliver functional software solutions</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="job-title">IT Intern</span>
+                    <span class="job-date">Feb 2025 - May 2025</span>
+                </div>
+                <p class="company">Ghana Revenue Authority (GRA)</p>
+                <ul class="job-description">
+                    <li>• Assisted in IT system operations and support tasks</li>
+                    <li>• Participated in technical troubleshooting and system maintenance</li>
+                    <li>• Gained exposure to enterprise-level IT infrastructure</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="job">
+                <p class="education-title">Pharmacy Management System</p>
+                <ul class="job-description">
+                    <li>• Built a full system with frontend, backend, and database integration</li>
+                    <li>• Implemented inventory, sales, and user management features</li>
+                    <li>• Connected system using JavaScript backend and SQL database</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <p class="education-title">AlphaChat</p>
+                <ul class="job-description">
+                    <li>• Real-time chat application (in development)</li>
+                    <li>• Features: authentication (Google, Apple, phone login), reactions, disappearing messages</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <p class="education-title">Alpha Travels</p>
+                <ul class="job-description">
+                    <li>• Travel booking platform concept with interactive map-based origin selection</li>
+                    <li>• Includes real-time transport availability features</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <p class="education-title">AlphaCast</p>
+                <ul class="job-description">
+                    <li>• Video-sharing platform inspired by YouTube</li>
+                    <li>• Built using HTML, CSS, and JavaScript with custom UI design</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">Backend Basics</div>
+                <div class="skill-item">SQL</div>
+                <div class="skill-item">UI/UX Design</div>
+                <div class="skill-item">API Integration</div>
+                <div class="skill-item">Git/GitHub</div>
+                <div class="skill-item">Problem Solving</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Certifications</h2>
+            <ul class="job-description">
+                <li>• ITIL (Placeholder)</li>
+                <li>• Frontend Developer (Placeholder)</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Career Goal</h2>
+            <p class="summary">
+                To become a Head of IT, leading development teams and building scalable, impactful technology systems.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
