@@ -1,0 +1,106 @@
+================================================================================
+                    RAYMOND OFOTSU AGORMEDAH
+                          Software Engineer | Frontend Developer
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Location: Accra, Ghana
+Email: raymondagormedah01@gmail.com
+Phone: 0538316309
+GitHub: github.com/ALPH4-007
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+Software Engineer specializing in Frontend Development with strong experience
+in building modern web applications and systems. Passionate about creating
+efficient, user-friendly digital solutions and continuously improving
+technical skills. Interested in advancing into leadership roles such as Head
+of IT.
+
+================================================================================
+EDUCATION
+================================================================================
+
+Ghana Communication Technology University (GCTU)
+BSc Information Technology
+2024 – 2028
+
+================================================================================
+EXPERIENCE
+================================================================================
+
+CREWSADE
+Software Developer
+3 Years Experience
+
+  • Developed and maintained web-based systems and applications
+  • Collaborated on frontend UI improvements and feature development
+  • Worked with team members to deliver functional software solutions
+
+GHANA REVENUE AUTHORITY (GRA)
+IT Intern
+Feb 2025 – May 2025
+
+  • Assisted in IT system operations and support tasks
+  • Participated in technical troubleshooting and system maintenance
+  • Gained exposure to enterprise-level IT infrastructure
+
+================================================================================
+PROJECTS
+================================================================================
+
+PHARMACY MANAGEMENT SYSTEM
+  • Built a full system with frontend, backend, and database integration
+  • Implemented inventory, sales, and user management features
+  • Connected system using JavaScript backend and SQL database
+
+ALPHACHAT
+  • Real-time chat application (in development)
+  • Features: authentication (Google, Apple, phone login), reactions,
+    disappearing messages
+
+ALPHA TRAVELS
+  • Travel booking platform concept with interactive map-based origin selection
+  • Includes real-time transport availability features
+
+ALPHACAST
+  • Video-sharing platform inspired by YouTube
+  • Built using HTML, CSS, and JavaScript with custom UI design
+
+================================================================================
+TECHNICAL SKILLS
+================================================================================
+
+  • Frontend Development (HTML, CSS, JavaScript)
+  • Backend Basics (JavaScript, SQL integration)
+  • UI/UX Design
+  • API Integration (in progress)
+  • Git & GitHub
+  • Problem Solving
+
+================================================================================
+CERTIFICATIONS
+================================================================================
+
+  • ITIL (Placeholder)
+  • Frontend Developer (Placeholder)
+
+================================================================================
+CAREER GOAL
+================================================================================
+
+To become a Head of IT, leading development teams and building scalable,
+impactful technology systems.
+
+================================================================================
+INTERESTS
+================================================================================
+
+  • Basketball
+  • Movies
+  • Gaming
+
+================================================================================
